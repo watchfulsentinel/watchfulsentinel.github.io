@@ -1,0 +1,12 @@
+/* Watchful Sentinel brand accents */
+:root {
+  --ws-accent: #1f6feb;
+}
+.dark {
+  --ws-accent: #58a6ff;
+}
+.logo a { font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.home-info .entry-content a,
+.post-content a { color: var(--ws-accent); box-shadow: none; text-decoration: underline; text-underline-offset: 3px; }
+.post-entry:hover { border-color: var(--ws-accent); }
+.logo a img { margin-inline-end: 10px; }

@@ -1,0 +1,103 @@
+baseURL: "https://watchfulsentinel.com/"
+languageCode: en-us
+title: Watchful Sentinel
+theme: PaperMod
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+
+pagination:
+  pagerSize: 10
+
+minify:
+  minifyOutput: true
+
+outputs:
+  home: [HTML, RSS, JSON]   # JSON powers the search page
+
+params:
+  env: production
+  label:
+    text: "Watchful Sentinel"
+    icon: /images/brand/sentinelsam-mark.svg
+    iconHeight: 46
+  assets:
+    favicon: /favicon.ico
+    favicon16x16: /favicon-16x16.png
+    favicon32x32: /favicon-32x32.png
+    apple_touch_icon: /apple-touch-icon.png
+    safari_pinned_tab: /favicon.svg
+  images: [/images/brand/og-image.png]
+  title: Watchful Sentinel
+  description: "Cloud security, Zero Trust, and Microsoft security engineering notes from the field."
+  keywords: [cybersecurity, Microsoft Defender, Purview, Entra ID, Zero Trust, Azure, NIST]
+  author: Mauricio Perdomo
+  defaultTheme: auto
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  ShowRssButtonInSectionTermList: true
+
+  homeInfoParams:
+    Title: "Watchful Sentinel"
+    Content: >
+      Security engineering notes, lab builds, and ideas on Microsoft security,
+      Zero Trust, and compliance. Written by Mauricio Perdomo: 20-year Army
+      veteran and cloud security consultant.
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/watchfulsentinel"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/REPLACE-ME"
+    - name: rss
+      url: "/index.xml"
+
+  editPost:
+    URL: "https://github.com/watchfulsentinel/watchfulsentinel.github.io/edit/main/content"
+    Text: "Suggest a change"
+    appendFilePath: true
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    threshold: 0.4
+    keys: [title, permalink, summary, content]
+
+menu:
+  main:
+    - identifier: posts
+      name: Blog
+      url: /posts/
+      weight: 10
+    - identifier: projects
+      name: Projects
+      url: /projects/
+      weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 40
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 50
+
+markup:
+  highlight:
+    noClasses: false
+    style: monokai
+  goldmark:
+    renderer:
+      unsafe: false
