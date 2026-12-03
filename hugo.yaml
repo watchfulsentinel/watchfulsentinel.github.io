@@ -55,8 +55,6 @@ params:
   socialIcons:
     - name: github
       url: "https://github.com/watchfulsentinel"
-    - name: linkedin
-      url: "https://www.linkedin.com/in/REPLACE-ME"
     - name: rss
       url: "/index.xml"
 

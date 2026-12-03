@@ -28,7 +28,6 @@ The logo is **Sam**, my companion of 14 years. He was the original watchful sent
 ## Connect
 
 - GitHub: [watchfulsentinel](https://github.com/watchfulsentinel)
-- LinkedIn: *add your profile link*
 
 ---
 

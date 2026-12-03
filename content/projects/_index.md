@@ -1,4 +1,4 @@
 ---
 title: "Projects"
-description: "Tools, scripts, and lab builds — each links to its GitHub repo."
+description: "Tools, scripts, and lab builds, each linked to its GitHub repo. First projects coming soon."
 ---

@@ -44,9 +44,9 @@ hugo server -D                          # preview at http://localhost:1313
 
 Set `draft: false` (or delete the line), commit, and push.
 
-- Add a project: copy `content/projects/sample-project.md`.
+- Add a project: `hugo new content projects/<repo-name>.md` (uses the project template), or create the file on GitHub.
 - Images: put them in `static/images/` and reference them as `/images/name.png`.
-- Edit menu, social links, and the homepage blurb in `hugo.yaml`. **Add your LinkedIn URL there and in `content/about.md`.**
+- Edit menu, social links, and the homepage blurb in `hugo.yaml`.
 - Brand colors: `assets/css/extended/brand.css`.
 
 Local preview needs Hugo **extended v0.158+** (`winget install Hugo.Hugo.Extended` on Windows).
