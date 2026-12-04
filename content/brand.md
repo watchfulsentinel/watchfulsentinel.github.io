@@ -1,5 +1,5 @@
 ---
-title: "SentinelSam and the Watchful Sentinel Brand"
+title: "SentinelSam and the WatchfulSentinel.com Brand"
 layout: single
 ShowToc: false
 ShowReadingTime: false
@@ -8,7 +8,7 @@ comments: false
 description: "Meet SentinelSam, the face of Watchful Sentinel. The story behind the logo, downloadable logo files, colors and usage guidelines."
 ---
 
-![SentinelSam, a shaggy black dog inside a hexagon, wearing a green tag shaped like a lock](/images/brand/sentinelsam-logo-light.svg)
+{{< brandlogo "primary" >}}
 
 ## Meet SentinelSam
 
@@ -18,19 +18,20 @@ The details are his: the shaggy fringe over his eyes, the rust-and-cream beard, 
 
 ## Logo files
 
-| Version | Best for | Download |
-| --- | --- | --- |
-| Full logo, light backgrounds | Documents, slides, light web pages | [SVG](/images/brand/sentinelsam-logo-light.svg) · [PNG](/images/brand/sentinelsam-logo-light.png) |
-| Full logo, dark backgrounds | Dark slides, banners | [SVG](/images/brand/sentinelsam-logo-dark.svg) · [PNG](/images/brand/sentinelsam-logo-dark.png) |
-| Mark only (Sam in the hexagon) | Profile pictures, icons, small spaces | [SVG](/images/brand/sentinelsam-mark.svg) · [PNG](/images/brand/sentinelsam-mark-1024.png) |
-| Social share image | Link previews | [PNG](/images/brand/og-image.png) |
+| Version | Best for | Light backgrounds | Dark backgrounds |
+| --- | --- | --- | --- |
+| **Primary**: SentinelSam under the icon, WatchfulSentinel.com beside it | Documents, slides, banners | [SVG](/images/brand/v2/watchfulsentinel-primary-light.svg) · [PNG](/images/brand/v2/watchfulsentinel-primary-light.png) | [SVG](/images/brand/v2/watchfulsentinel-primary-dark.svg) · [PNG](/images/brand/v2/watchfulsentinel-primary-dark.png) |
+| **Stacked**: SentinelSam under the icon | Profile pictures, square spaces | [SVG](/images/brand/v2/watchfulsentinel-stacked-light.svg) · [PNG](/images/brand/v2/watchfulsentinel-stacked-light.png) | [SVG](/images/brand/v2/watchfulsentinel-stacked-dark.svg) · [PNG](/images/brand/v2/watchfulsentinel-stacked-dark.png) |
+| **Compact**: icon and name only | Very small or narrow spaces | [SVG](/images/brand/v2/watchfulsentinel-compact-light.svg) | [SVG](/images/brand/v2/watchfulsentinel-compact-dark.svg) |
+| **Mark only**: Sam in the hexagon | Icons, favicons | [SVG](/images/brand/sentinelsam-mark.svg) · [PNG](/images/brand/sentinelsam-mark-1024.png) | |
 
 ## Colors and type
 
 | Name | Hex | Used for |
 | --- | --- | --- |
 | Sentinel Navy | `#0B1F3A` | Wordmark, backgrounds |
-| Tag Green | `#6CC24A` | Sam's tag, small accents |
+| Tag Green | `#6CC24A` | Sam's tag, ".com" on dark backgrounds |
+| Deep Green | `#3D8A26` | ".com" on light backgrounds |
 | Signal Blue | `#1F6FEB` | Links and highlights on the site |
 | Mist | `#F6F7F9` | Light backgrounds |
 

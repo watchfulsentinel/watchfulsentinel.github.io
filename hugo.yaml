@@ -24,7 +24,7 @@ taxonomies:
 params:
   env: production
   label:
-    text: "Watchful Sentinel"
+    text: "WatchfulSentinel.com"
     icon: /images/brand/sentinelsam-mark.svg
     iconHeight: 46
   assets:

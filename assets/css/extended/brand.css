@@ -2,10 +2,10 @@
 :root {
   --ws-accent: #1f6feb;
 }
-.dark {
+[data-theme="dark"] {
   --ws-accent: #58a6ff;
 }
-.logo a { font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.logo a { font-weight: 700; letter-spacing: 0.01em; }
 .home-info .entry-content a,
 .post-content a { color: var(--ws-accent); box-shadow: none; text-decoration: underline; text-underline-offset: 3px; }
 .post-entry:hover { border-color: var(--ws-accent); }
@@ -14,8 +14,8 @@
 /* Level badges */
 .ws-level { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.8em; font-weight: 600; text-decoration: none; border: 1px solid currentColor; box-shadow: none !important; }
 .ws-level-l1 { color: #2f7d32 !important; } .ws-level-l2 { color: #1f6feb !important; } .ws-level-l3 { color: #8250df !important; } .ws-level-l4 { color: #b35900 !important; }
-.dark .ws-level-l1 { color: #7ee787 !important; } .dark .ws-level-l2 { color: #79c0ff !important; } .dark .ws-level-l3 { color: #d2a8ff !important; } .dark .ws-level-l4 { color: #ffa657 !important; }
-.ws-verified { color: #2f7d32; } .dark .ws-verified { color: #7ee787; }
+[data-theme="dark"] .ws-level-l1 { color: #7ee787 !important; } [data-theme="dark"] .ws-level-l2 { color: #79c0ff !important; } [data-theme="dark"] .ws-level-l3 { color: #d2a8ff !important; } [data-theme="dark"] .ws-level-l4 { color: #ffa657 !important; }
+.ws-verified { color: #2f7d32; } [data-theme="dark"] .ws-verified { color: #7ee787; }
 
 /* Homepage path buttons */
 .ws-paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0 8px; }
@@ -29,3 +29,9 @@
 .ws-next { border-color: var(--ws-accent); }
 .ws-ai-note a { margin-left: 6px; font-size: 0.9em; }
 .ws-comments { margin-top: 40px; }
+
+/* Brand logo that follows light/dark theme */
+.ws-brandlogo img { max-width: 100%; height: auto; margin: 8px 0 0; }
+.ws-brandlogo .ws-logo-dark { display: none; }
+[data-theme="dark"] .ws-brandlogo .ws-logo-light { display: none; }
+[data-theme="dark"] .ws-brandlogo .ws-logo-dark { display: inline; }

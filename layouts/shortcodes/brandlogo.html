@@ -1,0 +1,6 @@
+{{- /* Shows the light or dark logo to match the site theme. Usage: {{< brandlogo "primary" >}} */ -}}
+{{- $kind := .Get 0 | default "primary" -}}
+<p class="ws-brandlogo">
+  <img class="ws-logo-light" src="{{ printf "/images/brand/v2/watchfulsentinel-%s-light.svg" $kind | relURL }}" alt="WatchfulSentinel.com logo: SentinelSam, a shaggy black dog in a hexagon wearing a green tag shaped like a lock">
+  <img class="ws-logo-dark" src="{{ printf "/images/brand/v2/watchfulsentinel-%s-dark.svg" $kind | relURL }}" alt="WatchfulSentinel.com logo: SentinelSam, a shaggy black dog in a hexagon wearing a green tag shaped like a lock">
+</p>
