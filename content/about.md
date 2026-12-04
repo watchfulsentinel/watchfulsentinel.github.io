@@ -14,7 +14,7 @@ Before tech I served **20 years in the U.S. Army**. I finished my career as a Cy
 
 ## About SentinelSam
 
-The logo is **Sam**, my companion of 14 years. He was the original watchful sentinel of our home. He wears his tag as a lock, keeping watch over everything here.
+The logo is **Sam**, my companion of 14 years. He was the original watchful sentinel of our home. He wears his tag as a lock, keeping watch over everything here. [See the SentinelSam brand page](/brand/) for his story and the logo files.
 
 ## Certifications
 

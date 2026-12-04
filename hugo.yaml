@@ -70,7 +70,7 @@ params:
         url: /start-here/#engineer-and-architect
 
   footer:
-    text: "Opinions are my own and do not represent my employer or any customer."
+    text: "Opinions are my own and do not represent my employer or any customer. Meet [SentinelSam](/brand/)."
 
   # Turn on once IDs are available (see README: "Comments" and "Analytics").
   giscus:
