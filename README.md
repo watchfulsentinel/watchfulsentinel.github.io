@@ -57,3 +57,26 @@ Local preview needs Hugo **extended v0.158+** (`winget install Hugo.Hugo.Extende
 - Favicons: `static/favicon.*`, `static/apple-touch-icon.png`, `static/android-chrome-*.png`
 - Social share image: `static/images/brand/og-image.png`
 - Full logos for docs, LinkedIn and slides: `static/images/brand/sentinelsam-logo-light.svg` / `-dark.svg`
+
+## Levels, AI notes and next steps (front matter)
+
+```yaml
+levels: [L2]                # L1 New to this · L2 Practitioner · L3 Engineer · L4 Expert
+last_verified: 2026-12-04   # shows "✓ Verified Dec 2026"
+ai_assist: "Editor mode. AI drafted from my lab notes; I rewrote and verified it."
+next: { title: "Next lesson title", url: "/lab-notes/next-lesson/" }
+```
+
+Lab Notes go in `content/lab-notes/`, Ninja Path lessons in `content/ninja/`, other posts in `content/posts/`.
+Keep unfinished drafts in the private Upskilling Ninja repo (`site-drafts/`), not here: this repo is public.
+
+## Comments (Giscus) — one-time setup
+
+1. Repo **Settings → General → Features**: tick **Discussions**, and create a category named **Q&A**.
+2. Install the Giscus app: https://github.com/apps/giscus (choose only this repo).
+3. Open https://giscus.app, enter `watchfulsentinel/watchfulsentinel.github.io`, pick the **Q&A** category, and copy `data-repo-id` and `data-category-id` into `params.giscus` in `hugo.yaml`.
+
+## Analytics — one-time setup
+
+Use one: Cloudflare Web Analytics (free, no cookies) → paste the site token into `params.analytics.cloudflareToken`;
+or GoatCounter (free for personal sites) → paste your code into `params.analytics.goatcounterCode`.

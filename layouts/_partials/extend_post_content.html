@@ -1,0 +1,12 @@
+{{- /* After the post body: "Next step" box and the "How AI helped" transparency note. */ -}}
+{{- with .Params.next }}
+<aside class="ws-box ws-next">
+  <strong>Next step:</strong> <a href="{{ .url | relURL }}">{{ .title }}</a>
+</aside>
+{{- end }}
+{{- with .Params.ai_assist }}
+<aside class="ws-box ws-ai-note">
+  <strong>How AI helped:</strong> {{ . | markdownify }}
+  <a href="{{ "start-here/#how-i-use-ai" | relURL }}">How I use AI</a>
+</aside>
+{{- end }}

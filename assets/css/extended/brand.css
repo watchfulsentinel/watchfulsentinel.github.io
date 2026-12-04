@@ -10,3 +10,22 @@
 .post-content a { color: var(--ws-accent); box-shadow: none; text-decoration: underline; text-underline-offset: 3px; }
 .post-entry:hover { border-color: var(--ws-accent); }
 .logo a img { margin-inline-end: 10px; }
+
+/* Level badges */
+.ws-level { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.8em; font-weight: 600; text-decoration: none; border: 1px solid currentColor; box-shadow: none !important; }
+.ws-level-l1 { color: #2f7d32 !important; } .ws-level-l2 { color: #1f6feb !important; } .ws-level-l3 { color: #8250df !important; } .ws-level-l4 { color: #b35900 !important; }
+.dark .ws-level-l1 { color: #7ee787 !important; } .dark .ws-level-l2 { color: #79c0ff !important; } .dark .ws-level-l3 { color: #d2a8ff !important; } .dark .ws-level-l4 { color: #ffa657 !important; }
+.ws-verified { color: #2f7d32; } .dark .ws-verified { color: #7ee787; }
+
+/* Homepage path buttons */
+.ws-paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0 8px; }
+.ws-path-btn { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--entry); text-decoration: none; box-shadow: none !important; transition: border-color .15s, transform .15s; }
+.ws-path-btn:hover { border-color: var(--ws-accent); transform: translateY(-1px); }
+.ws-path-title { font-weight: 700; color: var(--primary); }
+.ws-path-sub { font-size: 0.85em; color: var(--secondary); }
+
+/* Boxes after post content */
+.ws-box { margin: 28px 0 0; padding: 12px 16px; border-radius: 8px; border: 1px solid var(--border); background: var(--code-bg); font-size: 0.92em; }
+.ws-next { border-color: var(--ws-accent); }
+.ws-ai-note a { margin-left: 6px; font-size: 0.9em; }
+.ws-comments { margin-top: 40px; }

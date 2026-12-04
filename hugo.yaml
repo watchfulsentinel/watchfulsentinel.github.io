@@ -16,6 +16,11 @@ minify:
 outputs:
   home: [HTML, RSS, JSON]   # JSON powers the search page
 
+taxonomies:
+  tag: tags
+  level: levels
+  series: series
+
 params:
   env: production
   label:
@@ -30,8 +35,10 @@ params:
     safari_pinned_tab: /favicon.svg
   images: [/images/brand/og-image.png]
   title: Watchful Sentinel
-  description: "Cloud security, Zero Trust, and Microsoft security engineering notes from the field."
-  keywords: [cybersecurity, Microsoft Defender, Purview, Entra ID, Zero Trust, Azure, NIST]
+  description: "Practical Microsoft security and AI governance, from first lab to the executive decision. Learn it. Lab it. Prove it."
+  keywords: [cybersecurity, AI governance, AI agent security, Microsoft Defender, Purview, Entra ID, Zero Trust, NIST AI RMF, federal]
+  mainSections: [posts, lab-notes, ninja]
+  comments: true
   author: Mauricio Perdomo
   defaultTheme: auto
   disableThemeToggle: false
@@ -46,11 +53,34 @@ params:
   ShowRssButtonInSectionTermList: true
 
   homeInfoParams:
-    Title: "Watchful Sentinel"
+    Title: "Learn it. Lab it. Prove it."
     Content: >
-      Security engineering notes, lab builds, and ideas on Microsoft security,
-      Zero Trust, and compliance. Written by Mauricio Perdomo: 20-year Army
-      veteran and cloud security consultant.
+      Practical Microsoft security and AI governance, from your first lab to the
+      executive decision. Written by Mauricio Perdomo, a 20-year Army veteran
+      and cloud security consultant, and guarded by SentinelSam.
+    Buttons:
+      - title: "I'm new"
+        sub: "Start with the basics (L1)"
+        url: /start-here/#new-to-this
+      - title: "I run it daily"
+        sub: "Labs and fixes (L2)"
+        url: /start-here/#practitioner
+      - title: "I design it"
+        sub: "Architecture and AI governance (L3–L4)"
+        url: /start-here/#engineer-and-architect
+
+  footer:
+    text: "Opinions are my own and do not represent my employer or any customer."
+
+  # Turn on once IDs are available (see README: "Comments" and "Analytics").
+  giscus:
+    repo: "watchfulsentinel/watchfulsentinel.github.io"
+    repoID: ""
+    category: "Q&A"
+    categoryID: ""
+  analytics:
+    cloudflareToken: ""
+    goatcounterCode: ""
 
   socialIcons:
     - name: github
@@ -71,26 +101,34 @@ params:
 
 menu:
   main:
+    - identifier: start
+      name: Start Here
+      url: /start-here/
+      weight: 10
+    - identifier: ninja
+      name: Ninja Paths
+      url: /ninja/
+      weight: 20
+    - identifier: labnotes
+      name: Lab Notes
+      url: /lab-notes/
+      weight: 30
     - identifier: posts
       name: Blog
       url: /posts/
-      weight: 10
+      weight: 40
     - identifier: projects
       name: Projects
       url: /projects/
-      weight: 20
-    - identifier: tags
-      name: Tags
-      url: /tags/
-      weight: 30
-    - identifier: search
-      name: Search
-      url: /search/
-      weight: 40
+      weight: 50
     - identifier: about
       name: About
       url: /about/
-      weight: 50
+      weight: 60
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 70
 
 markup:
   highlight:

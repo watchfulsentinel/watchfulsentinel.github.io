@@ -1,0 +1,9 @@
+{{- /* Privacy-friendly analytics. Renders only when a token or code is set in hugo.yaml, and only in production builds. */ -}}
+{{- if hugo.IsProduction }}
+{{- with site.Params.analytics.cloudflareToken }}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>
+{{- end }}
+{{- with site.Params.analytics.goatcounterCode }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{{- end }}
+{{- end }}

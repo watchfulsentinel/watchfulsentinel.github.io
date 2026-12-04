@@ -1,0 +1,25 @@
+{{- /* Site override of PaperMod home_info: adds "choose your level" buttons. */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    {{- with .Buttons }}
+    <nav class="ws-paths" aria-label="Choose where to start">
+        {{- range . }}
+        <a class="ws-path-btn" href="{{ .url | relURL }}">
+            <span class="ws-path-title">{{ .title }}</span>
+            <span class="ws-path-sub">{{ .sub }}</span>
+        </a>
+        {{- end }}
+    </nav>
+    {{- end }}
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- end -}}

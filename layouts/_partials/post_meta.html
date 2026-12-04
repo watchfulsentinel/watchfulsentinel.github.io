@@ -1,0 +1,35 @@
+{{- /* Site override of PaperMod post_meta: adds level badges and a "verified" date. */ -}}
+{{- $meta := slice }}
+
+{{- $names := dict "L1" "L1 · New to this" "L2" "L2 · Practitioner" "L3" "L3 · Engineer" "L4" "L4 · Expert" }}
+{{- with .Params.levels }}
+    {{- $badges := slice }}
+    {{- range . }}
+        {{- $label := index $names . | default . }}
+        {{- $url := printf "/levels/%s/" (urlize (lower .)) | relURL }}
+        {{- $badges = $badges | append (printf "<a class='ws-level ws-level-%s' href='%s' title='Content at this level'>%s</a>" (lower .) $url $label) }}
+    {{- end }}
+    {{- $meta = $meta | append (delimit $badges " ") }}
+{{- end }}
+
+{{- if not .Date.IsZero -}}
+    {{- $meta = $meta | append (printf "<span title='%s'>%s</span>" (.Date | time.Format "2006-01-02T15:04:05-07:00") (.Date | time.Format (default ":date_long" site.Params.DateFormat))) }}
+{{- end }}
+
+{{- with .Params.last_verified }}
+    {{- $meta = $meta | append (printf "<span class='ws-verified' title='Last checked against Microsoft documentation'>✓ Verified %s</span>" (time.Format "Jan 2006" .)) }}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+    {{- $meta = $meta | append (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime))) }}
+{{- end }}
+
+{{- if not (.Param "hideAuthor") -}}
+    {{- with (partial "author.html" .) }}
+        {{- $meta = $meta | append (printf "<span>%s</span>" .) }}
+    {{- end }}
+{{- end }}
+
+{{- with $meta }}
+    {{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
+{{- end -}}
