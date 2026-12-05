@@ -33,6 +33,7 @@ Tip: don't try to learn everything. Pick one product, build one lab, and explain
 
 You know the portals and want things that work in a real tenant.
 
+- **[M365: Ground Zero to Mature Operations](/m365-ground-zero/):** take a tenant from empty to well-run, with PowerShell to verify every step. Start with [Part 1: Brand your tenant](/m365-ground-zero/01-brand-your-tenant/).
 - **[Lab Notes](/lab-notes/):** one lab, start to finish, including what broke and how I fixed it.
 - Browse everything at [L2 · Practitioner](/levels/l2/).
 

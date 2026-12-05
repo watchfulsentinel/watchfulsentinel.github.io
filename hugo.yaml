@@ -37,7 +37,7 @@ params:
   title: Watchful Sentinel
   description: "Practical Microsoft security and AI governance, from first lab to the executive decision. Learn it. Lab it. Prove it."
   keywords: [cybersecurity, AI governance, AI agent security, Microsoft Defender, Purview, Entra ID, Zero Trust, NIST AI RMF, federal]
-  mainSections: [posts, lab-notes, ninja]
+  mainSections: [posts, lab-notes, ninja, m365-ground-zero]
   comments: true
   author: Mauricio Perdomo
   defaultTheme: auto

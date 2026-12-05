@@ -7,6 +7,7 @@ description: "Upskilling Ninja by Watchful Sentinel: one learning path per produ
 
 | Path | Levels | Status |
 | --- | --- | --- |
+| **[M365: Ground Zero to Mature Operations](/m365-ground-zero/)**: build and run a tenant end to end | L1–L3 | **Part 1 live** |
 | Microsoft Defender XDR | L1–L2 first, then L3 | Coming January 2027 |
 | Microsoft Entra | L1 first | Coming February 2027 |
 | Microsoft Purview | L1–L3 | Planned |
