@@ -9,7 +9,7 @@ last_verified: 2026-12-14
 ai_assist: "Editor mode. AI drafted this from my lab notes and chat history; I built the labels and policy in my own lab and checked the facts against Microsoft Learn."
 ---
 
-**TL;DR:** Don't delete labels that are already in use. Build the new taxonomy alongside them, publish it to a pilot group only, exclude that group from the old label policies, and and check which policy sits lowest in the order, because that's the one whose settings win. Labels are the foundation for Copilot data controls later, so get the taxonomy right first.
+**TL;DR:** Don't delete labels that are already in use. Build the new taxonomy alongside them, publish it to a pilot group only, exclude that group from the old label policies, and check which policy sits lowest in the order, because its settings win. Labels are the foundation for Copilot data controls later, so get the taxonomy right first.
 
 **Who this is for:** Purview admins and anyone preparing data for Microsoft 365 Copilot. **Prerequisites:** Compliance Administrator or Information Protection Administrator.
 
