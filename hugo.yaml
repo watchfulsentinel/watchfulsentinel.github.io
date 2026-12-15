@@ -79,7 +79,7 @@ params:
     category: "Q&A"
     categoryID: ""
   analytics:
-    cloudflareToken: ""
+    cloudflareToken: "d10837132a2444e3b5246aa626f1581b"
     goatcounterCode: ""
 
   socialIcons:
