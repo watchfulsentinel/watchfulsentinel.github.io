@@ -4,7 +4,7 @@ date: 2026-12-22
 summary: "If you know KQL from Defender or Sentinel and need Splunk's SPL (or the other way round), here's the translation table, the gotchas, and a side-by-side Copilot usage query."
 tags: [kql, splunk, spl, hunting, sentinel, defender-xdr, copilot]
 levels: [L2, L3]
-ai_assist: "Editor mode. AI drafted this from my private cheat sheet and checked the syntax against Microsoft Learn and Splunk documentation; I tested the queries in my lab."
+ai_assist: "Editor mode. AI drafted this from my private cheat sheet and checked the syntax against Microsoft Learn and Splunk documentation; I reviewed and edited it. The queries are syntax-checked but not yet lab-tested. I'll update this note once they are."
 ---
 
 **TL;DR:** KQL (Kusto Query Language, used in Microsoft Defender XDR and Sentinel) and SPL (Splunk's Search Processing Language) do the same job with different words. `summarize` is `stats`, `extend` is `eval`, `project` is `table`. The table below covers most daily hunting.
